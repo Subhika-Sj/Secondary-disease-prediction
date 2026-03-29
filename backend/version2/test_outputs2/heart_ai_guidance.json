@@ -1,0 +1,172 @@
+{
+  "secondary_ai_opinion": {
+    "suggested_secondary_conditions": [
+      {
+        "name": "High Kidney Disease Risk",
+        "risk_level": "High",
+        "why": [
+          "Kidney disease often co-occurs with heart disease.",
+          "High blood pressure and high cholesterol levels increase the risk of kidney disease."
+        ]
+      },
+      {
+        "name": "Diabetes",
+        "risk_level": "Medium",
+        "why": [
+          "Family history of hypertension increases the risk of diabetes.",
+          "Obesity and physical inactivity contribute to insulin resistance."
+        ]
+      },
+      {
+        "name": "High Cholesterol",
+        "risk_level": "Medium",
+        "why": [
+          "High LDL levels are a major risk factor for heart disease.",
+          "Diet and lifestyle play a significant role in managing cholesterol levels."
+        ]
+      },
+      {
+        "name": "Obesity",
+        "risk_level": "Low",
+        "why": [
+          "Excess weight increases the risk of heart disease and diabetes.",
+          "Maintaining a healthy weight through diet and exercise is crucial."
+        ]
+      }
+    ],
+    "primary_to_secondary_factors": [
+      {
+        "factor": "High Blood Pressure",
+        "reason": "A major risk factor for heart disease and kidney disease."
+      },
+      {
+        "factor": "High Cholesterol",
+        "reason": "Increases the risk of heart disease and contributes to kidney disease."
+      }
+    ]
+  },
+  "precautions": {
+    "do_now": [
+      "Monitor blood pressure regularly.",
+      "Maintain a healthy diet and exercise regularly."
+    ],
+    "avoid": [
+      "Avoid smoking and excessive alcohol consumption.",
+      "Limit sodium intake to reduce blood pressure."
+    ],
+    "monitor": [
+      "Monitor for signs of kidney disease, such as swelling in the legs and feet.",
+      "Regularly check blood sugar levels if diabetic."
+    ]
+  },
+  "medication_guidance": {
+    "note": "Consult a doctor before starting any new medications.",
+    "examples_common_medicines": [
+      "Atorvastatin (example)",
+      "Amlodipine (example)",
+      "Losartan (example)",
+      "Metoprolol (example)",
+      "Hydrochlorothiazide (example)"
+    ],
+    "what_they_help_with": [
+      "Lowering blood pressure and cholesterol levels.",
+      "Managing symptoms of heart disease and kidney disease."
+    ],
+    "do_not_do": [
+      "Do not stop taking medications without consulting a doctor.",
+      "Do not take medications that are not prescribed by a doctor."
+    ],
+    "ask_doctor_about": [
+      "Ask your doctor about medications to manage high blood pressure and cholesterol levels.",
+      "Ask about medications to prevent kidney disease."
+    ]
+  },
+  "doctor_specialists": {
+    "primary": [
+      "Cardiologist",
+      "Nephrologist"
+    ],
+    "secondary": [
+      "Endocrinologist",
+      "Dietitian"
+    ],
+    "when_to_seek_urgent_care": [
+      "Seek urgent care if experiencing chest pain or shortness of breath.",
+      "Seek immediate care if experiencing severe headache or confusion."
+    ]
+  },
+  "scenario_forecast": {
+    "with_doctor": {
+      "5_year": [
+        "Blood pressure and cholesterol levels are well-managed.",
+        "Kidney disease risk is reduced."
+      ],
+      "10_year": [
+        "Heart disease risk is significantly reduced.",
+        "Kidney disease risk is minimized."
+      ]
+    },
+    "without_doctor": {
+      "5_year": [
+        "Blood pressure and cholesterol levels may worsen.",
+        "Kidney disease risk increases."
+      ],
+      "10_year": [
+        "Heart disease risk increases.",
+        "Kidney disease risk becomes more severe."
+      ]
+    },
+    "risk_trend": "Decrease",
+    "why_risk_trend": [
+      "Regular monitoring and medication adherence reduce the risk of heart disease and kidney disease.",
+      "Lifestyle modifications, such as diet and exercise, contribute to a decrease in risk."
+    ]
+  },
+  "first_aid_and_emergency_prep": {
+    "red_flags_call_emergency": [
+      "Chest pain or pressure.",
+      "Severe headache or confusion.",
+      "Difficulty breathing or shortness of breath.",
+      "Fainting or loss of consciousness.",
+      "Severe injury or trauma."
+    ],
+    "home_first_aid": [
+      "Monitor blood pressure and blood sugar levels.",
+      "Apply ice packs to reduce swelling.",
+      "Use antiseptic wipes to clean wounds."
+    ],
+    "emergency_kit_items": [
+      "Thermometer",
+      "BP monitor",
+      "Glucometer",
+      "ORS",
+      "Bandages",
+      "Antiseptic wipes",
+      "Ice pack",
+      "Walking cane"
+    ]
+  },
+  "personalized_lifestyle_advice": {
+    "summary": [
+      "Maintain a healthy diet and exercise regularly.",
+      "Monitor blood pressure and blood sugar levels.",
+      "Avoid smoking and excessive alcohol consumption."
+    ],
+    "nutrition": [
+      "Eat a balanced diet rich in fruits, vegetables, and whole grains.",
+      "Limit sodium intake to reduce blood pressure."
+    ],
+    "activity": [
+      "Engage in moderate-intensity exercise, such as brisk walking.",
+      "Increase physical activity to reduce the risk of heart disease and kidney disease."
+    ],
+    "sleep_stress": [
+      "Get at least 7-8 hours of sleep per night.",
+      "Practice stress-reducing techniques, such as meditation or deep breathing."
+    ],
+    "habits_smoking_alcohol": [
+      "Avoid smoking and excessive alcohol consumption.",
+      "Limit sodium intake to reduce blood pressure."
+    ]
+  }
+}

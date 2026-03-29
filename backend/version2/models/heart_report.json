@@ -1,0 +1,21 @@
+{
+  "name": "heart",
+  "target_col": "condition",
+  "input_columns": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "accuracy": 0.9,
+  "model_path": "C:\\gitt\\trichynew\\models\\heart_model.pkl"
+}

@@ -1,0 +1,42 @@
+{
+  "diabetes": {
+    "facts": [
+      "Healthy eating, physical activity, and weight management can reduce type 2 diabetes risk.",
+      "Warning signs may include increased thirst, frequent urination, fatigue, and blurred vision.",
+      "Regular glucose monitoring and follow-up with a clinician are important when risk is high."
+    ],
+    "emergency": [
+      "Seek urgent care for confusion, severe weakness, fainting, or signs of very high/low blood sugar."
+    ]
+  },
+  "heart": {
+    "facts": [
+      "Heart disease risk is influenced by blood pressure, cholesterol, smoking, diabetes, obesity, and inactivity.",
+      "Warning signs can include chest discomfort, shortness of breath, pain radiating to arm/jaw, nausea, sweating.",
+      "Lifestyle changes plus medical evaluation can reduce complications when risk is high."
+    ],
+    "emergency": [
+      "Call emergency services for chest pain/pressure lasting more than a few minutes, or sudden shortness of breath."
+    ]
+  },
+  "stroke": {
+    "facts": [
+      "FAST warning signs: Face drooping, Arm weakness, Speech difficulty, Time to call emergency services.",
+      "Stroke risk increases with hypertension, diabetes, smoking, heart disease, and high cholesterol.",
+      "Immediate medical attention improves outcomes; do not wait if symptoms appear."
+    ],
+    "emergency": [
+      "Sudden weakness on one side, trouble speaking, vision loss, severe headache: treat as emergency."
+    ]
+  },
+  "parkinson": {
+    "facts": [
+      "Early signs may include tremor, stiffness, slowness of movement, and balance issues.",
+      "Speech and voice changes can occur; neurological evaluation is recommended for confirmation.",
+      "Exercise, sleep, and physiotherapy can improve quality of life under medical guidance."
+    ],
+    "emergency": [
+      "Seek medical help for sudden severe confusion, falls with injury, or difficulty swallowing/breathing."
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "secondary_ai_opinion": {
+    "suggested_secondary_conditions": [
+      {
+        "name": "Hypertension",
+        "risk_level": "High",
+        "why": [
+          "High blood pressure is a common comorbidity with diabetes.",
+          "Uncontrolled hypertension can worsen diabetes-related complications."
+        ]
+      },
+      {
+        "name": "Obesity",
+        "risk_level": "High",
+        "why": [
+          "Obesity is a significant risk factor for developing type 2 diabetes.",
+          "Maintaining a healthy weight can improve insulin sensitivity and glucose control."
+        ]
+      },
+      {
+        "name": "Sleep Apnea",
+        "risk_level": "Medium",
+        "why": [
+          "Sleep apnea is a common comorbidity with diabetes.",
+          "Untreated sleep apnea can worsen glucose control and increase the risk of cardiovascular complications."
+        ]
+      },
+      {
+        "name": "Kidney Disease",
+        "risk_level": "Medium",
+        "why": [
+          "Diabetes is a leading cause of kidney disease.",
+          "Early detection and management of kidney disease can prevent progression to end-stage renal disease."
+        ]
+      }
+    ],
+    "primary_to_secondary_factors": [
+      {
+        "factor": "Genetic predisposition",
+        "reason": "Family history of diabetes"
+      },
+      {
+        "factor": "Insulin resistance",
+        "reason": "High BMI and low physical activity"
+      }
+    ]
+  },
+  "precautions": {
+    "do_now": [
+      "Monitor blood glucose levels regularly.",
+      "Maintain a healthy diet and exercise routine."
+    ],
+    "avoid": [
+      "Consuming high-sugar and high-fat foods.",
+      "Smoking and excessive alcohol consumption."
+    ],
+    "monitor": [
+      "Blood pressure and kidney function regularly."
+    ]
+  },
+  "medication_guidance": {
+    "note": "Medications should only be taken under the guidance of a healthcare professional.",
+    "examples_common_medicines": [
+      "Metformin",
+      "Glimepiride (example)",
+      "Sitagliptin (example)",
+      "Empagliflozin (example)",
+      "Semaglutide (example)"
+    ],
+    "what_they_help_with": [
+      "Lowering blood glucose levels.",
+      "Improving insulin sensitivity."
+    ],
+    "do_not_do": [
+      "Self-medicate or adjust medication doses without consulting a doctor."
+    ],
+    "ask_doctor_about": [
+      "Medication side effects and interactions.",
+      "Adjusting medication doses based on glucose monitoring results."
+    ]
+  },
+  "doctor_specialists": {
+    "primary": [
+      "Endocrinologist",
+      "Primary care physician"
+    ],
+    "secondary": [
+      "Cardiologist",
+      "Nephrologist"
+    ],
+    "when_to_seek_urgent_care": [
+      "Severe hypoglycemia or hyperglycemia.",
+      "Sudden changes in vision or kidney function."
+    ]
+  },
+  "scenario_forecast": {
+    "with_doctor": {
+      "5_year": [
+        "Blood glucose levels under control.",
+        "Regular monitoring and medication adjustments."
+      ],
+      "10_year": [
+        "Reduced risk of diabetes-related complications.",
+        "Improved quality of life."
+      ]
+    },
+    "without_doctor": {
+      "5_year": [
+        "Uncontrolled blood glucose levels.",
+        "Increased risk of diabetes-related complications."
+      ],
+      "10_year": [
+        "Severe diabetes-related complications.",
+        "Reduced quality of life."
+      ]
+    },
+    "risk_trend": "Increase",
+    "why_risk_trend": [
+      "Poor glucose control and lack of regular monitoring.",
+      "Increased risk of diabetes-related complications."
+    ]
+  },
+  "first_aid_and_emergency_prep": {
+    "red_flags_call_emergency": [
+      "Sudden severe chest pain.",
+      "Severe difficulty breathing.",
+      "Sudden severe headache or confusion."
+    ],
+    "home_first_aid": [
+      "Monitor blood glucose levels and adjust medication doses as needed.",
+      "Maintain a healthy diet and exercise routine."
+    ],
+    "emergency_kit_items": [
+      "Thermometer",
+      "BP monitor",
+      "Glucometer",
+      "ORS",
+      "Bandages",
+      "Antiseptic",
+      "Ice pack",
+      "Walking cane"
+    ]
+  },
+  "personalized_lifestyle_advice": {
+    "summary": [
+      "Maintain a healthy diet and exercise routine.",
+      "Monitor blood glucose levels regularly."
+    ],
+    "nutrition": [
+      "Eat a balanced diet with plenty of fruits and vegetables.",
+      "Limit sugary and high-fat foods."
+    ],
+    "activity": [
+      "Engage in regular physical activity, such as walking or jogging.",
+      "Avoid sedentary behavior."
+    ],
+    "sleep_stress": [
+      "Get at least 7-8 hours of sleep per night.",
+      "Practice stress-reducing techniques, such as meditation or deep breathing."
+    ],
+    "habits_smoking_alcohol": [
+      "Avoid smoking and excessive alcohol consumption.",
+      "Seek support for quitting smoking or reducing alcohol intake."
+    ]
+  }
+}

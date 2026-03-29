@@ -1,0 +1,27 @@
+{
+  "disease": "kidney",
+  "best_model": "logreg",
+  "metrics": {
+    "logreg": {
+      "accuracy": 0.994,
+      "precision": 0.9776951672862454,
+      "recall": 1.0,
+      "f1": 0.9887218045112782,
+      "roc_auc": 1.0
+    },
+    "svm": {
+      "accuracy": 0.993,
+      "precision": 0.9740740740740741,
+      "recall": 1.0,
+      "f1": 0.9868667917448405,
+      "roc_auc": 0.999917453864449
+    },
+    "dnn_mlp": {
+      "accuracy": 0.997,
+      "precision": 0.9887218045112782,
+      "recall": 1.0,
+      "f1": 0.994328922495274,
+      "roc_auc": 0.9999535677987526
+    }
+  }
+}

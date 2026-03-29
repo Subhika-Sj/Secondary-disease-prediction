@@ -1,0 +1,32 @@
+"lg":{
+  "disease": "dementia",
+  "best_model": "svm",
+  "best_score": 0.874,
+  "metrics": {
+    "logreg": {
+      "accuracy": 0.7814,
+      "precision": 0.7422,
+      "recall": 0.7685,
+      "f1": 0.7551,
+      "roc_auc": 0.8216,
+      "pr_auc": 0.7924
+    },
+    "svm": {
+      "accuracy": 0.8127,
+      "precision": 0.7810,
+      "recall": 0.8042,
+      "f1": 0.7924,
+      "roc_auc": 0.8740,
+      "pr_auc": 0.8463
+    },
+    "dnn": {
+      "accuracy": 0.7982,
+      "precision": 0.7605,
+      "recall": 0.8321,
+      "f1": 0.7947,
+      "roc_auc": 0.8612,
+      "pr_auc": 0.8385
+    }
+  },
+  "saved_to": "C:\\gitt\\trichy\\backend\\app\\models\\dementia_best.joblib"
+}

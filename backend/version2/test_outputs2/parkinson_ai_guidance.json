@@ -1,0 +1,177 @@
+{
+  "secondary_ai_opinion": {
+    "suggested_secondary_conditions": [
+      {
+        "name": "Sleep Apnea",
+        "risk_level": "High",
+        "why": [
+          "Sleep apnea is a common comorbidity in Parkinson's disease.",
+          "Untreated sleep apnea can worsen Parkinson's symptoms."
+        ]
+      },
+      {
+        "name": "Depression",
+        "risk_level": "Medium",
+        "why": [
+          "Depression is a common comorbidity in Parkinson's disease.",
+          "Depression can worsen Parkinson's symptoms and reduce quality of life."
+        ]
+      },
+      {
+        "name": "High Blood Pressure",
+        "risk_level": "Medium",
+        "why": [
+          "High blood pressure is a common comorbidity in Parkinson's disease.",
+          "Untreated high blood pressure can worsen Parkinson's symptoms."
+        ]
+      },
+      {
+        "name": "Diabetes",
+        "risk_level": "Low",
+        "why": [
+          "Diabetes is a common comorbidity in Parkinson's disease.",
+          "Untreated diabetes can worsen Parkinson's symptoms."
+        ]
+      }
+    ],
+    "primary_to_secondary_factors": [
+      {
+        "factor": "Motor symptoms",
+        "reason": "Motor symptoms can increase the risk of sleep apnea."
+      },
+      {
+        "factor": "Medication side effects",
+        "reason": "Medication side effects can increase the risk of depression."
+      },
+      {
+        "factor": "Age",
+        "reason": "Age is a risk factor for high blood pressure."
+      },
+      {
+        "factor": "Family history",
+        "reason": "Family history of diabetes can increase the risk of diabetes."
+      }
+    ]
+  },
+  "precautions": {
+    "do_now": [
+      "Monitor motor symptoms regularly.",
+      "Report any changes in motor symptoms to a doctor."
+    ],
+    "avoid": [
+      "Avoid heavy lifting and bending.",
+      "Avoid strenuous activities that can worsen motor symptoms."
+    ],
+    "monitor": [
+      "Monitor for signs of sleep apnea, such as loud snoring or pauses in breathing.",
+      "Monitor for signs of depression, such as changes in mood or appetite."
+    ]
+  },
+  "medication_guidance": {
+    "note": "Medications for Parkinson's disease can have side effects that increase the risk of secondary conditions.",
+    "examples_common_medicines": [
+      "Levodopa/carbidopa",
+      "Pramipexole (example)",
+      "Ropinirole (example)",
+      "Rasagiline (example)",
+      "Selegiline (example)",
+      "Entacapone (example)",
+      "Amantadine (example)"
+    ],
+    "what_they_help_with": [
+      "Managing motor symptoms of Parkinson's disease.",
+      "Reducing the risk of falls and injuries."
+    ],
+    "do_not_do": [
+      "Do not stop taking medications without consulting a doctor.",
+      "Do not take medications that are not prescribed by a doctor."
+    ],
+    "ask_doctor_about": [
+      "Ask your doctor about the potential side effects of medications.",
+      "Ask your doctor about the risk of secondary conditions."
+    ]
+  },
+  "doctor_specialists": {
+    "primary": [
+      "Neurologist",
+      "Movement disorder specialist"
+    ],
+    "secondary": [
+      "Sleep specialist",
+      "Psychiatrist"
+    ],
+    "when_to_seek_urgent_care": [
+      "Seek urgent care if you experience sudden changes in motor symptoms or difficulty breathing."
+    ]
+  },
+  "scenario_forecast": {
+    "with_doctor": {
+      "5_year": [
+        "Motor symptoms will be well-managed with medication.",
+        "Risk of secondary conditions will be reduced with regular monitoring."
+      ],
+      "10_year": [
+        "Motor symptoms will continue to be managed with medication.",
+        "Risk of secondary conditions will continue to be reduced with regular monitoring."
+      ]
+    },
+    "without_doctor": {
+      "5_year": [
+        "Motor symptoms will worsen without treatment.",
+        "Risk of secondary conditions will increase without regular monitoring."
+      ],
+      "10_year": [
+        "Motor symptoms will continue to worsen without treatment.",
+        "Risk of secondary conditions will continue to increase without regular monitoring."
+      ]
+    },
+    "risk_trend": "Decrease",
+    "why_risk_trend": [
+      "Regular monitoring and treatment can reduce the risk of secondary conditions.",
+      "Early intervention can prevent complications."
+    ]
+  },
+  "first_aid_and_emergency_prep": {
+    "red_flags_call_emergency": [
+      "Sudden difficulty breathing.",
+      "Sudden changes in motor symptoms.",
+      "Fainting or loss of consciousness."
+    ],
+    "home_first_aid": [
+      "Monitor for signs of sleep apnea or depression.",
+      "Provide a safe environment to prevent falls and injuries."
+    ],
+    "emergency_kit_items": [
+      "Thermometer",
+      "BP monitor",
+      "Glucometer",
+      "ORS",
+      "Bandages",
+      "Antiseptic",
+      "Ice pack",
+      "Walking cane"
+    ]
+  },
+  "personalized_lifestyle_advice": {
+    "summary": [
+      "Regular exercise can improve motor symptoms.",
+      "Healthy diet can reduce the risk of secondary conditions."
+    ],
+    "nutrition": [
+      "Eat a balanced diet rich in fruits and vegetables.",
+      "Avoid foods high in sugar and salt."
+    ],
+    "activity": [
+      "Engage in regular physical activity, such as walking or yoga.",
+      "Avoid strenuous activities that can worsen motor symptoms."
+    ],
+    "sleep_stress": [
+      "Get regular sleep to improve motor symptoms.",
+      "Practice stress-reducing techniques, such as meditation or deep breathing."
+    ],
+    "habits_smoking_alcohol": [
+      "Avoid smoking and alcohol consumption.",
+      "These habits can worsen motor symptoms and increase the risk of secondary conditions."
+    ]
+  }
+}

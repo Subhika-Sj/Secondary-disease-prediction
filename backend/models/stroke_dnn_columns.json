@@ -1,0 +1,18 @@
+{
+  "numeric_cols": [
+    "age",
+    "hypertension",
+    "heart_disease",
+    "avg_glucose_level",
+    "bmi"
+  ],
+  "categorical_cols": [
+    "gender",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "smoking_status"
+  ],
+  "target": "stroke",
+  "input_dim_after_transform": 21
+}

@@ -1,0 +1,45 @@
+CREATE DATABASE healthdb;
+
+
+CREATE TABLE IF NOT EXISTS prediction_results (
+    id BIGSERIAL PRIMARY KEY,
+    created_at TIMESTAMP DEFAULT NOW(),
+    disease_type VARCHAR(30) NOT NULL,
+    request_json JSONB NOT NULL,
+    response_json JSONB NOT NULL
+);
+
+
+CREATE TABLE IF NOT EXISTS users (
+    id BIGSERIAL PRIMARY KEY,
+    full_name VARCHAR(120),
+    email VARCHAR(180) UNIQUE NOT NULL,
+    password_hash TEXT NOT NULL,
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+ALTER TABLE prediction_results
+ADD COLUMN IF NOT EXISTS user_id BIGINT NULL;
+
+ALTER TABLE prediction_results
+ADD CONSTRAINT fk_prediction_user
+FOREIGN KEY (user_id) REFERENCES users(id)
+ON DELETE SET NULL;
+
+
+
+
+
+
+
+
+
+
+
+ollama pull phi3:mini
+
+
+
+
+ollama run phi3:mini
+

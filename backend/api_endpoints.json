@@ -1,0 +1,56 @@
+[
+  {
+    "method": "GET",
+    "path": "/",
+    "summary": "Root",
+    "tags": []
+  },
+  {
+    "method": "GET",
+    "path": "/api/history",
+    "summary": "History",
+    "tags": [
+      "Predictions"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/predict",
+    "summary": "Predict All",
+    "tags": [
+      "Predictions"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/predict/diabetes",
+    "summary": "Predict Diabetes",
+    "tags": [
+      "Predictions"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/predict/heart",
+    "summary": "Predict Heart",
+    "tags": [
+      "Predictions"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/predict/parkinson",
+    "summary": "Predict Parkinson",
+    "tags": [
+      "Predictions"
+    ]
+  },
+  {
+    "method": "POST",
+    "path": "/api/predict/stroke",
+    "summary": "Predict Stroke",
+    "tags": [
+      "Predictions"
+    ]
+  }
+]

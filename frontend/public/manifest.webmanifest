@@ -1,0 +1,16 @@
+{
+  "name": "Trichy Health Portal",
+  "short_name": "Trichy",
+  "description": "Professional Health Risk Assessment and Medical Passport",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

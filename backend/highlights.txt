@@ -1,0 +1,17 @@
+MLPClassifier(hidden_layer_sizes=(64, 32))
+That means:
+
+Input layer (number of features)
+
+Hidden layer 1 → 64 neurons
+
+Hidden layer 2 → 32 neurons
+
+Output layer → 1 neuron (binary classification)
+
+That is literally a Deep Neural Network (DNN).
+
+Deep = more than 1 hidden layer.
+we used 2 hidden layers.
+
+

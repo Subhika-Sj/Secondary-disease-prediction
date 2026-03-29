@@ -1,0 +1,18 @@
+{
+  "name": "stroke",
+  "target_col": "stroke",
+  "input_columns": [
+    "gender",
+    "age",
+    "hypertension",
+    "heart_disease",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "avg_glucose_level",
+    "bmi",
+    "smoking_status"
+  ],
+  "accuracy": 0.7455968688845401,
+  "model_path": "C:\\gitt\\trichynew\\models\\stroke_model.pkl"
+}
