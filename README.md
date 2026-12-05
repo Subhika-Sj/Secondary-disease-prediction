@@ -23,7 +23,7 @@ An AI-powered healthcare application for disease prediction, secondary risk asse
 2. Enters the required health parameters.
 3. FastAPI processes the request using a trained ML model.
 4. The application displays the prediction, risk assessment and explanations.
-5. Prediction records can be saved for future reference.
+5. Prediction records can be saved for future references.
 
 ## Setup
 
